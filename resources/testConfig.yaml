@@ -1,0 +1,24 @@
+experiment: 
+  name: hpccg
+  outputDir: ./results 
+  repetitions: 1
+
+cluster: 
+  maxNodes: 7 
+  coresPerNode: 4 
+
+benchmark: 
+  binary: /nfs/home/paper2/experiments/HPCCG/hpccg
+
+sweep: 
+  resources: 
+    maxNtasks: 28 
+    maxNtasksPerNode: 4
+    maxCPUsPerTask: 1 
+
+  problemParameters: 
+    maxNx: 170
+    maxNy: 170
+    maxNz: 170 
+    step: 10 
+    
